@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Typewriter Container -->
+    <a href="index.html" style="text-decoration: none; color: inherit">
+      <h3 id="typewriter"></h3>
+    </a>
+
+    <script>
+      const text = "Home";
+      let i = 0;
+      const speed = 100;
+
+      function typeWriter() {
+        const element = document.getElementById("typewriter");
+        if (i === 0) element.innerHTML = ""; // Clear before typing
+        if (i < text.length) {
+          element.innerHTML += text.charAt(i);
+          i++;
+          setTimeout(typeWriter, speed);
+        }
+      }
+
+      window.onload = typeWriter;
+    </script>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark padding-top:120px">
+      <div class="container">
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="about.html">About Me</a></li>
+            <li class="nav-item"><a class="nav-link" href="project.html">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- Projects Section -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-5">My Projects</h2>
+        <p class="lead">Feel free to dive into my projects below.</p>
+    </div>
+    </section>
+      
+  <div class="row g-4">
+  <!-- Project 1 -->
+  <div class="col-md-4">
+    <section class="project-card">
+      <h2 class="card-title">My Recipe Book </h2>
+      <p></p>
+      <a href="https://ra-phanda.github.io/My-Recipebook-App/">View Project</a>
+    </section>
+  </div>
+
+  <!-- Project 2 -->
+  <div class="col-md-4">
+    <section class="project-card">
+      <h2 class="card-title">World Clock App</h2>
+      <p class="card-text"></p>
+      <a href="https://ra-phanda.github.io/World-clock-App/">View Project</a>
+    </section>
+  </div>
+
+  <!-- Project 3 -->
+  <div class="col-md-4">
+    <section class="project-card">
+      <h2 class="card-title">Image Gallery Plus</h2>
+      <p></p>
+      <a href="https://ra-phanda.github.io/Image-Gallery-Plus/">View Project</a>
+    </section>
+    </div>
+  
+    <!-- Project 4 -->
+  <div class="col-md-4">
+    <section class="project-card">
+      <h2 class="card-title">Pine City Zoo</h2>
+      <p></p>
+      <a href="https://ra-phanda.github.io/Pine-City-Zoo/">View Project</a>
+    </section>
+    </div>
+     <!-- Project 5 -->
+  <div class="col-md-4">
+    <section class="project-card">
+      <h2 class="card-title">Calculator</h2>
+      <p></p>
+      <a href="https://ra-phanda.github.io/Calculator-App/">View Project</a>
+    </section>
+
+    </div>
+        <!-- Project 6 -->
+  <div class="col-md-4">
+    <section class="project-card">
+      <h2 class="card-title">Solar App System </h2>
+      <p></p>
+      <a href="https://ra-phanda.github.io/Solar-App-System/">View Project</a>
+    </section>
+
+    </div>
+    </div>
+    
+    
+  </body>
+</html>

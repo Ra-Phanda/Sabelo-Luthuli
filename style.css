@@ -1,0 +1,84 @@
+body {
+  margin: 0;
+  font-family: , sans-serif;
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+header, footer {
+  text-align: center;
+  padding: 2rem;
+  background-color: #121212;
+  border-bottom: 1px solid #333;
+}
+
+h1, h2 {
+  color: #00ffe7;
+  text-shadow: 0 0 10px #00ffe7;
+}
+
+a {
+  color: #00ffe7;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #ff00c8;
+  text-shadow: 0 0 5px #ff00c8;
+}
+
+.project-card {
+  background-color: #1e1e1e;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 1rem;
+  margin: 1rem;
+  box-shadow: 0 0 10px rgba(0, 255, 231, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 20px rgba(255, 0, 200, 0.4);
+}
+
+button {
+  background-color: #00ffe7;
+  color: #0f0f0f;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background-color: #ff00c8;
+  color: #fff;
+}
+
+
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.project-card {
+  transition: transform 0.2s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px) scale(1.02);
+}
+.card-body {
+  min-height: 200px; /* Adjust as needed */
+}
+
